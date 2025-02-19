@@ -23,3 +23,6 @@ There are a few custom string functions to do things like [trim](https://en.wiki
 
 ## Files
 All files are simple ASCII [text files](https://en.wikipedia.org/wiki/Text_file) with one exception, the player data is stored in a [binary file](https://en.wikipedia.org/wiki/Binary_file).
+
+# License
+YaGs is licensed under the [Unlicense](https://unlicense.org/). You are free to use any of the YaGs code without any restrictions.
