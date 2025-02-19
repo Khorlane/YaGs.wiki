@@ -13,4 +13,4 @@ The Game Loop
 End of The Game Loop
 Perform one time shut down processing
 ```
-Processing input from players and sending output to players requires a list of players with their current state. In YaGs, this is a [Doubly Linked List](https://en.wikipedia.org/wiki/Doubly_linked_list) stucture (PlayerList).
+Processing input from players and sending output to players requires a list of players with their current state (and other info). In YaGs, this is a [Doubly Linked List](https://en.wikipedia.org/wiki/Doubly_linked_list) stucture (PlayerList).
