@@ -20,3 +20,6 @@ YaGs, being a MUD server, uses [Berkeley sockets](https://en.wikipedia.org/wiki/
 
 ## Strings
 There are a few custom string functions to do things like [trim](https://en.wikipedia.org/wiki/Trimming_(computer_programming)).
+
+## Files
+All files are simple [text files](https://en.wikipedia.org/wiki/Text_file)s
