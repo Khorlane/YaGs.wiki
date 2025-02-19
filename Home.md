@@ -11,9 +11,12 @@ The content of this wiki **DOES NOT** attempt to provide understanding of the fo
 
 The content of this wiki **DOES** attempt to provide an understanding of the major blocks of code within `YaGs.c` and the supporting directories and files that are required to make YaGs a functional MUD.
 
-# Developemnt Environment
-The YaGs development environment is **Visual Studio 2022** running on Windows 11 with WSL2 Ubuntu-22.04.3-LTS installed. The Visual Studio project is configured to perform the 'build' process on WSL2 Ubuntu-22.04.3-LTS using WSL2 GCC Toolset. This means that YaGs.c _could_ be moved to a Linux machine and compiled.
+# Development
+## Environment
+The YaGs development environment is **Visual Studio 2022** running on Windows 11 with WSL2 Ubuntu-22.04.3-LTS installed. The Visual Studio project is configured to perform the 'build' process on WSL2 Ubuntu-22.04.3-LTS using WSL2 GCC Toolset. This means that `YaGs.c` _could_ be moved to a Linux machine and compiled without making any changes.
 
 ## Sockets
 YaGs, being a MUD server, uses [Berkeley sockets](https://en.wikipedia.org/wiki/Berkeley_sockets) on operates in [non-blocking](https://en.wikipedia.org/wiki/Berkeley_sockets#Blocking_and_non-blocking_mode) mode. 
 
+## Strings
+There are a few custom string functions to do things like [trim](https://en.wikipedia.org/wiki/Trimming_(computer_programming)).
