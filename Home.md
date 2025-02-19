@@ -8,6 +8,7 @@ The content of this wiki **DOES NOT** attempt to provide understanding of the fo
 * Visual Studio 2022
 * Socket programming
 * OS environments and tools (Windows, Linux, WSL, GCC)
+* MUDs and MUD terminology
 
 The content of this wiki **DOES** attempt to provide an understanding of the major blocks of code within `YaGs.c` and the supporting directories and files that are required to make YaGs a functional MUD.
 
