@@ -7,7 +7,7 @@ The [Library](https://github.com/Khorlane/YaGs/tree/master/Library) folder conta
 ## Greeting
 The contents are displayed to the player when they connect to the game. This should be changed to reflect your MUD's name.
 ## Help
-Used by the **Help** command. This file contains a bunch of stuff that is not implemented in YaGs, but feel free to implement them. Note: this file contains the MUD name in a number of places. MyCoolMud was used a placeholder, change this to your MUD's name.
+Used by the **Help** command. This file contains a bunch of stuff that is not implemented in YaGs, but feel free to implement them. Note: this file contains the MUD name in a number of places. **MyCoolMud** was used a placeholder, change this to your MUD's name.
 ## Motd
 This is the **Message of the day**. You might change this when a new version is released.
 ## ValidNames
