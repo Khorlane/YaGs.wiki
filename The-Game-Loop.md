@@ -7,10 +7,10 @@ The Game Loop
   Spawn/Move mobs
   Check for players trying to connect
   If there are no players, then sleep and check for new players until we have a least 1 player connected
-  Get input from all players
   Process input for all players
   Send output to all players
   Sleep
 End of The Game Loop
 Perform one time shut down processing
 ```
+Processing input from players and sending output to players requires a list of players with their current state. In YaGs, this is a [Doubly Linked List](https://en.wikipedia.org/wiki/Doubly_linked_list) stucture (PlayerList).
