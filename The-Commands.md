@@ -1,1 +1,2 @@
 # Commands
+Players interact with game by issuing commands like `status`, `who', `help', `buy`, `sell', and many more. Two **tightly coupled** components are used to process commands: the `CommandTable` and the `DoCommand` function. 
