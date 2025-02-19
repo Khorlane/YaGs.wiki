@@ -30,11 +30,9 @@ Contains the [Objects](https://en.wikipedia.org/wiki/Item_(game_terminology)) th
 ## Rooms
 The YaGs game world consists of interconnected rooms navigated by 8 compass directions and up, down.
 ### Format
-`<Room name>`<br/>
-`<Short description>`<br/>
-`<Multi-line long description>`<br/>
-`Attack:    <Attack type>`<br/>
-`Level:     <Mob level>`<br/>
-`HitPoints: <Additional hit points in addition to the default determined by Level>`<br/>
-`ExpPoints: <Additional experience points in addition to the default determined by Level>`<br/>
-`Loot:      <Object name>`<br/>
+`<Room number> <Room name>`<br/>
+`<Multi-line description>`<br/>
+`Terrain:   <Terrain type>`<br/>
+`Flags:     <Room flags>`<br/>
+`N     NE    E     SE    S     SW    W     NW    Up    Down`<br/>
+`##### ##### ##### ##### ##### ##### ##### ##### ##### #####`<br/>
