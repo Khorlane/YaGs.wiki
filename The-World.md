@@ -31,6 +31,8 @@ Contains the [Objects](https://en.wikipedia.org/wiki/Item_(game_terminology)) th
 `Value:    <A value associated with the given object, e.g. for a sword, this is damage it does>`<br/>
 <br/>
 Object name must be unique and is typically two words that make it relatively easy to distinguish one object from another object.
+<br/>
+Some examples of object type are Weapon, Armor, Food, Drink. Subtype further defines Type, if needed.
 ## Rooms
 The YaGs game world consists of interconnected rooms navigated by 8 compass directions and up, down.
 ### Format
@@ -40,3 +42,5 @@ The YaGs game world consists of interconnected rooms navigated by 8 compass dire
 `Flags:     <Room flags>`<br/>
 `N     NE    E     SE    S     SW    W     NW    Up    Down`<br/>
 `##### ##### ##### ##### ##### ##### ##### ##### ##### #####`<br/>
+<br/>
+The last two lines are the room exits. To keep the parsing code for exits simple, all exits are set to `#####`, then change `#####` to a valid room number for valid exits. For example, if room 150 is to the North of this room, then change the first `#####` to `00150`.
