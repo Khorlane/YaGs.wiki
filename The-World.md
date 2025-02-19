@@ -7,7 +7,7 @@ YaGs accesses these file as needed, by opening the file, searching for a given M
 ## Mobiles
 Contains the [Mobs](https://en.wikipedia.org/wiki/Mob_(video_games)) that inhabit our world.
 ### Format
-`<Mob Name>`<br/>
+`<Mob name>`<br/>
 `<Short description>`<br/>
 `<Multi-line long description>`<br/>
 `Attack:    <Attack type>`<br/>
@@ -18,18 +18,19 @@ Contains the [Mobs](https://en.wikipedia.org/wiki/Mob_(video_games)) that inhabi
 ## Objects
 Contains the [Objects](https://en.wikipedia.org/wiki/Item_(game_terminology)) that exist in our world.
 ### Format
-`<Mob Name>`<br/>
-`<Short description>`<br/>
+`<Object name>`<br/>
+`<Short description 1>`<br/>
+`<Short description 2>`<br/>
 `<Multi-line long description>`<br/>
-`Attack:    <Attack type>`<br/>
-`Level:     <Mob level>`<br/>
-`HitPoints: <Additional hit points in addition to the default determined by Level>`<br/>
-`ExpPoints: <Additional experience points in addition to the default determined by Level>`<br/>
-`Loot:      <Object name>`<br/>
+`Weight:   <The weight of the object>`<br/>
+`Cost:     <Cost for buying/selling this object>`<br/>
+`Type:     <Object type>`<br/>
+`Subtype:  <Object subtype>`<br/>
+`Value:    <A value associated with the given object, e.g. for a sword, this is damage it does>`<br/>
 ## Rooms
 The YaGs game world consists of interconnected rooms navigated by 8 compass directions and up, down.
 ### Format
-`<Mob Name>`<br/>
+`<Room name>`<br/>
 `<Short description>`<br/>
 `<Multi-line long description>`<br/>
 `Attack:    <Attack type>`<br/>
