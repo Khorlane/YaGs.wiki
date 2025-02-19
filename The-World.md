@@ -12,9 +12,10 @@ Contains the [Mobs](https://en.wikipedia.org/wiki/Mob_(video_games)) that inhabi
 `<Multi-line long description>`<br/>
 `Attack:    <Attack type>`<br/>
 `Level:     <Mob level>`<br/>
-`HitPoints: <Additional hit points in addition to the default determined by Level>`<br/>
-`ExpPoints: <Additional experience points in addition to the default determined by Level>`<br/>
+`HitPoints: <Additional hit points - added to the default determined by Level>`<br/>
+`ExpPoints: <Additional experience - added to the default determined by Level>`<br/>
 `Loot:      <Object name>`<br/>
+
 ## Objects
 Contains the [Objects](https://en.wikipedia.org/wiki/Item_(game_terminology)) that exist in our world.
 ### Format
