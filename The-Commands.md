@@ -1,6 +1,6 @@
 # Commands
 Players interact with game by issuing commands like `status`, `who', `help', `buy`, `sell`, and many more. Two **tightly coupled** components are used to process commands: the `CommandTable` and `DoCommand` arrays.
-## Comand Table
+## ComandTable
 The command table contains the following information for each command
 * Name
 * Admin - only the owner of the mud should be able to issues these commands.
