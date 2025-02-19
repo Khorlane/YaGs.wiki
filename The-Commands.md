@@ -1,5 +1,7 @@
 # Commands
-Players interact with game by issuing commands like `status`, `who', `help', `buy`, `sell`, and many more. Two **tightly coupled** components are used to process commands: the `CommandTable` and the `DoCommand` function. The command table contains the following information for each command;
+Players interact with game by issuing commands like `status`, `who', `help', `buy`, `sell`, and many more. Two **tightly coupled** components are used to process commands: the `CommandTable` and the `DoCommand` function.
+## Comand Table
+The command table contains the following information for each command;
 * Name
 * Admin - only the owner of the mud should be able to issues these commands.
 * Level - minimum player level before they can use this command.
