@@ -1,5 +1,5 @@
 # Commands
-Players interact with game by issuing commands like `status`, `who', `help', `buy`, `sell`, and many more. Two **tightly coupled** components are used to process commands: the `CommandTable` and the `DoCommand` table.
+Players interact with game by issuing commands like `status`, `who', `help', `buy`, `sell`, and many more. Two **tightly coupled** components are used to process commands: the `CommandTable` and `DoCommand` arrays.
 ## Comand Table
 The command table contains the following information for each command
 * Name
@@ -12,5 +12,5 @@ The command table contains the following information for each command
 * Max Words - used to help validate commands
 * Message - hint message, if Min/Max words is not valid
 
-## DoCommand Table
-The entries in this table **MUST** be in same order as the Command Table. 
+## DoCommand
+The entries in this table **MUST** be in same order as `CommandTable`. 
