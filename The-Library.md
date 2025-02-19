@@ -1,1 +1,1 @@
-# Library
+# [Library](https://github.com/Khorlane/YaGs/tree/master/Library)
