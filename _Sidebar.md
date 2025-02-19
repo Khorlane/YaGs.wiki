@@ -3,3 +3,5 @@
 [The Library](https://github.com/Khorlane/YaGs/wiki/The-Library)
 
 [The World](https://github.com/Khorlane/YaGs/wiki/The-World)
+
+[The Game Loop](https://github.com/Khorlane/YaGs/wiki/The-Game-Loop)
