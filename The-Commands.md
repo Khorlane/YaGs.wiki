@@ -13,4 +13,4 @@ The command table contains the following information for each command
 * Message - hint message, if Min/Max words is not valid
 
 ## DoCommand
-The entries in this table **MUST** be in same order as `CommandTable`. 
+The entries in this array **MUST** be in same order as `CommandTable` array. 
