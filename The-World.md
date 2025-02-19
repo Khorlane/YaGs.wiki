@@ -15,6 +15,7 @@ Contains the [Mobs](https://en.wikipedia.org/wiki/Mob_(video_games)) that inhabi
 `HitPoints: <Additional hit points - added to the default determined by Level>`<br/>
 `ExpPoints: <Additional experience - added to the default determined by Level>`<br/>
 `Loot:      <Object name>`<br/>
+<br/>
 Mob name must be unique and is typically two words that make it relatively easy to distinguish one mob from another mob.
 ## Objects
 Contains the [Objects](https://en.wikipedia.org/wiki/Item_(game_terminology)) that exist in our world.
