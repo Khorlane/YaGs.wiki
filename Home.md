@@ -22,4 +22,4 @@ YaGs, being a MUD server, uses [Berkeley sockets](https://en.wikipedia.org/wiki/
 There are a few custom string functions to do things like [trim](https://en.wikipedia.org/wiki/Trimming_(computer_programming)).
 
 ## Files
-All files are simple [text files](https://en.wikipedia.org/wiki/Text_file)s
+All files are simple ASCII [text files](https://en.wikipedia.org/wiki/Text_file) with one exception, the player data is stored in a [binary file].(https://en.wikipedia.org/wiki/Binary_file)
