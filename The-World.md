@@ -44,5 +44,5 @@ The YaGs game world consists of interconnected rooms navigated by 8 compass dire
 `##### ##### ##### ##### ##### ##### ##### ##### ##### #####`<br/>
 <br/>
 The last two lines are the room exits. To keep the parsing code for exits simple, all exits are set to `#####`, then change `#####` to a valid room number for valid exits.
-<br/>
+
 For example, if room 150 is to the North of this room, then change the first `#####` to `00150`.
