@@ -1,6 +1,6 @@
 # Welcome to the YaGs wiki!
 ## YaGs
-Yet another Game server. YaGs is fairly simple [MUD](https://en.wikipedia.org/wiki/Multi-user_dungeon) server that is wholly contained in a single file `YaGs.c` of C code ([C11 Standard](https://en.wikipedia.org/wiki/C11_(C_standard_revision))).
+Yet another Game server. YaGs is fairly simple [MUD](https://en.wikipedia.org/wiki/Multi-user_dungeon) server that is in a single file `YaGs.c` of C code ([C11 Standard](https://en.wikipedia.org/wiki/C11_(C_standard_revision))).
 
 ## Wiki
 The content of this wiki **DOES NOT** attempt to provide understanding of the following topics:
@@ -9,11 +9,11 @@ The content of this wiki **DOES NOT** attempt to provide understanding of the fo
 * Socket programming
 * OS environments and tools (Windows, Linux, WSL, GCC)
 
-The content of this wiki **DOES** attempt to provide an understanding of the major blocks of code within YaGs.c and the supporting directories and files that are required to make YaGs a functional MUD.
+The content of this wiki **DOES** attempt to provide an understanding of the major blocks of code within `YaGs.c` and the supporting directories and files that are required to make YaGs a functional MUD.
 
 # Developemnt Environment
 The YaGs development environment is **Visual Studio 2022** running on Windows 11 with WSL2 Ubuntu-22.04.3-LTS installed. The Visual Studio project is configured to perform the 'build' process on WSL2 Ubuntu-22.04.3-LTS using WSL2 GCC Toolset. This means that YaGs.c _could_ be moved to a Linux machine and compiled.
 
 ## Sockets
-YaGs, being a MUD server, uses [Berkeley sockets](https://en.wikipedia.org/wiki/Berkeley_sockets).
+YaGs, being a MUD server, uses [Berkeley sockets](https://en.wikipedia.org/wiki/Berkeley_sockets) on operates in [non-blocking](https://en.wikipedia.org/wiki/Berkeley_sockets#Blocking_and_non-blocking_mode) mode. 
 
